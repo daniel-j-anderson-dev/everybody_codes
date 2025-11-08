@@ -1,0 +1,3 @@
+Largarath,Nyrixfroth,Selkdar,Lithardith,Syldra,Karthxar,Tharzral,Dorpyxis,Tharnmarn,Kharmir,Kharaxar,Zalketh,Aelralis,Glaurthyris,Urzor,Cynvarjoris,Voraxmarn,Ardengnaris,Anoraelor,Xyrdrith
+
+L13,R11,L5,R17,L14,R8,L8,R17,L19,R19,L5,R7,L5,R5,L5,R15,L5,R9,L5,R5,L6,R11,L6,R16,L11,R7,L15,R19,L16
